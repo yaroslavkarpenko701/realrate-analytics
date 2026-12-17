@@ -1,0 +1,34 @@
+table,column,error_type,records_affected,share_of_table_pct
+users,(рядок),частковий дублікат акаунта,81,0.98
+users,email,різний регістр email,22,0.27
+users,first_name,зайві пробіли в імені/прізвищі,22,0.27
+users,first_name,різний регістр імені/прізвища,17,0.21
+users,email,помилка в домені email,14,0.17
+users,last_name,зайві пробіли в імені/прізвищі,12,0.15
+users,email,зайві пробіли в email,11,0.13
+users,last_name,різний регістр імені/прізвища,11,0.13
+users,first_name,латиниця замість кирилиці,10,0.12
+users,last_name,орфографічні помилки в імені/прізвищі,9,0.11
+users,first_name,орфографічні помилки в імені/прізвищі,8,0.1
+users,last_name,змішані алфавіти (схожі літери кирилиці/латиниці),8,0.1
+users,last_name,латиниця замість кирилиці,7,0.08
+users,first_name,службове значення замість імені,4,0.05
+users,first_name,змішані алфавіти (схожі літери кирилиці/латиниці),3,0.04
+sessions,ended_at,NULL у ended_at (сесія не закрита),946,0.94
+sessions,ended_at,аномально довга сесія (12+ годин),640,0.64
+sessions,(рядок),дублікат сесії,500,0.5
+sessions,ended_at,нульова тривалість сесії без подій,268,0.27
+reviews,(рядок),дублікат відгуку (подвійна відправка),32,0.79
+reviews,comment_text,орфографічні помилки,24,0.59
+reviews,session_id,NULL у session_id (втрата зв'язку із сесією),22,0.54
+reviews,comment_text,зайві пробіли в тексті,19,0.47
+reviews,comment_text,текст суперечить оцінці,10,0.25
+reviews,comment_text,текст ВЕЛИКИМИ ЛІТЕРАМИ,9,0.22
+reviews,staff_id,NULL у staff_id попри згадку працівника в тексті,9,0.22
+reviews,overall_rating,суперечливі оцінки (критерії проти загальної),7,0.17
+reviews,specific_rating,суперечливі оцінки (критерії проти загальної),7,0.17
+reviews,staff_rating,суперечливі оцінки (критерії проти загальної),7,0.17
+reviews,comment_text,нижній регістр без пунктуації,6,0.15
+reviews,comment_text,службові символи / артефакти в тексті,5,0.12
+events,establishment_id,NULL у view_establishment (збій трекінгу),4181,0.97
+events,(рядок),дублікат події (подвійний запис),3801,0.88
